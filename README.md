@@ -1,7 +1,9 @@
 # Hey, I'm John Mark.
 
-I like developer tools, AI systems, and figuring out how things work.
+I once started building an IDE for Android because I couldn't find one I liked. That's the kind of problem I enjoy working on.
 
-I care about good interfaces, fast software, and keeping things lightweight.
+I'm interested in developer tools, Linux, and AI automation. I like software that's fast, easy to use, and light on resources.
 
-Currently studying computer science through CS50x.
+### Right now
+
+Working through [CS50x](https://cs50.harvard.edu/x/) and learning how software works under the hood.
